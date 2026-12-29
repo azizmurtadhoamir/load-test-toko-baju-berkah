@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Baju Berkah - Fashion Berkualitas</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+    body { background: #f8f9fa; color: #111; }
+    header {
+      background: #111; color: #fff; padding: 16px 32px;
+      display: flex; justify-content: space-between; align-items: center;
+      position: sticky; top: 0;
+    }
+    .logo { font-size: 20px; font-weight: bold; letter-spacing: 1px; }
+    .cart { background: #fff; color: #111; padding: 6px 14px; border-radius: 20px; font-weight: 600; font-size: 14px; }
+    .hero {
+      background: linear-gradient(135deg, #1f2937, #111827); color: #fff;
+      padding: 60px 32px; text-align: center;
+    }
+    .hero h1 { font-size: 36px; margin-bottom: 12px; }
+    .hero p { color: #d1d5db; font-size: 16px; }
+    .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+    .section-title { font-size: 22px; margin-bottom: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .card {
+      background: #fff; border-radius: 12px; overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06); display: flex; flex-direction: column;
+    }
+    .thumb {
+      height: 150px; display: flex; align-items: center; justify-content: center;
+      font-size: 48px; background: #e5e7eb;
+    }
+    .card-body { padding: 16px; flex: 1; display: flex; flex-direction: column; }
+    .card-body h3 { font-size: 16px; margin-bottom: 6px; }
+    .price { font-weight: bold; color: #2563eb; margin-bottom: 14px; }
+    button {
+      margin-top: auto; width: 100%; padding: 10px; border: none;
+      border-radius: 8px; background: #111; color: #fff;
+      font-weight: 600; cursor: pointer;
+    }
+    button:hover { background: #333; }
+    footer { text-align: center; padding: 24px; color: #6b7280; font-size: 13px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">TOKO BAJU BERKAH</div>
+    <div class="cart">Keranjang: <span id="cart-count">0</span></div>
+  </header>
+
+  <section class="hero">
+    <h1>Koleksi Terbaru 2026</h1>
+    <p>Pilihan pakaian nyaman dan berkualitas dari Toko Baju Berkah</p>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title">Produk Terlaris</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="thumb">👕</div>
+        <div class="card-body">
+          <h3>Kaos Cotton Combed 30s</h3>
+          <p class="price">Rp 65.000</p>
+          <button onclick="addToCart()">+ Keranjang</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb">👔</div>
+        <div class="card-body">
+          <h3>Kemeja Flanel Kasual</h3>
+          <p class="price">Rp 145.000</p>
+          <button onclick="addToCart()">+ Keranjang</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb">🧥</div>
+        <div class="card-body">
+          <h3>Jaket Hoodie Fleece</h3>
+          <p class="price">Rp 185.000</p>
+          <button onclick="addToCart()">+ Keranjang</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb">👖</div>
+        <div class="card-body">
+          <h3>Celana Chino Slimfit</h3>
+          <p class="price">Rp 155.000</p>
+          <button onclick="addToCart()">+ Keranjang</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>&copy; 2026 Toko Baju Berkah — Local Load Testing Environment</footer>
+
+  <script>
+    let count = 0;
+    function addToCart() {
+      count++;
+      document.getElementById('cart-count').textContent = count;
+    }
+  </script>
+</body>
+</html><h1>Halo! Ini server lokal untuk Load Testing.</h1> 
